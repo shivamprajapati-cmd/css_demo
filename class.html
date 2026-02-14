@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Full Detailed Demo</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Bootstrap -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+<style>
+body {
+  font-family: 'Montserrat', sans-serif;
+  padding: 20px;
+  background: #4e95ff;
+}
+.text-shadow{
+    color: #ff9800;
+    font-size:70px;
+}
+
+/* Section Boxes */
+.section-box {
+  background: #ffe4f8;
+  padding: 15px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* 1. Borders */
+.border-demo{
+  margin:10px 0;
+  padding:10px;
+  border:2px solid black;
+}
+.top{border-top:4px solid black;}
+.right{border-right:4px dashed red;}
+.bottom{border-bottom:4px dotted blue;}
+.left{border-left:4px solid green;}
+
+/* 2. Hover */
+.hover-box{
+  width:180px;
+  height:120px;
+  background:#ff9800;
+  transition:0.4s;
+  display:inline-block;
+}
+.hover-box:hover{
+  background:#4caf50;
+  transform:scale(1.2);
+}
+
+/* 3. Anchor */
+a:visited{color:purple;}
+a:active{color:red;}
+
+/* 4. Pseudo Elements */
+.pseudo p::first-letter{font-size:32px;color:red;}
+.pseudo p::first-line{font-weight:bold;}
+.pseudo p::selection{background:red;color:white;}
+.pseudo p::before{content:"🌿 ";}
+
+/* 5. Display */
+.inline{display:inline;background:yellow;padding:5px;margin:5px;}
+.inline-block{display:inline-block;width:120px;height:50px;background:lightgreen;margin:5px;}
+.flex{display:flex;gap:10px;}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+
+/* 6. Position */
+.relative{position:relative;background:#eee;height:100px;padding:10px;margin-bottom:15px;}
+.absolute{position:absolute;right:10px;top:10px;background:black;color:white;padding:5px;}
+.fixed{position:fixed;bottom:10px;left:10px;background:red;color:white;padding:5px;}
+.sticky{position:sticky;top:0;background:gold;padding:5px;margin-bottom:15px;}
+
+/* 7. Image Hover Zoom */
+.img-box{
+  width:250px;
+  overflow:hidden;
+  margin:10px 0;
+}
+.img-box img{
+  width:100%;
+  transition:0.5s;
+  border-radius:5px;
+}
+.img-box:hover img{
+  transform:scale(1.3);
+}
+
+/* 8. Lists with Different Styles */
+
+/* Square bullets outside */
+.list-square {
+  list-style-type: square;
+  list-style-position: outside;
+  margin-bottom: 15px;
+  padding-left: 20px;
+}
+
+/* Circle bullets inside */
+.list-circle {
+  list-style-type: circle;
+  list-style-position: inside;
+  margin-bottom: 15px;
+}
+
+/* Disc bullets (default) */
+.list-disc {
+  list-style-type: disc;
+  margin-bottom: 15px;
+  padding-left: 20px;
+}
+
+
+
+/* 9. Visibility */
+.visibility img:hover{
+  visibility:hidden;
+  transition:0.01s;
+}
+
+/* 10. Cursor */
+.cursor{padding:10px;border:1px solid #ccc;margin:5px;display:inline-block;border-radius:5px;}
+.pointer{cursor:pointer;}
+.wait{cursor:wait;}
+.zoom{cursor:zoom-in;}
+.not{cursor:not-allowed;}
+.move{cursor:move;}
+.text{cursor:text;}
+.help{cursor:help;}
+.copy{cursor:copy;}
+
+/* 11. Button */
+.btn-div{
+  background:#2196f3;
+  color:white;
+  padding:10px 20px;
+  display:inline-block;
+  border-radius:5px;
+  cursor:pointer;
+  text-align:center;
+  margin:5px 0;
+}
+
+/* 12. Filters */
+.filters img{
+  width:250px;
+  height:150px;
+  object-fit:cover;
+  margin:5px;
+  border-radius:5px;
+}
+.blur{ filter: blur(3px); }
+.gray{ filter: grayscale(100%); }
+.sepia{ filter: sepia(100%); }
+.bright{ filter: brightness(150%); }
+
+/* 13. Colors */
+.color{padding:15px;color:white;margin:5px;border-radius:5px;text-align:center;font-weight:bold;}
+.hex{background:#ff5733;}
+.rgb{background:rgb(0,150,0);}
+.rgba{background:rgba(0,0,255,0.6);}
+.hsl{background:hsl(200,70%,50%);}
+.hsla{background:hsla(300,70%,50%,0.6);}
+.name{background:gold;color:black;}
+
+/* 14. CSS Selectors */
+p { color: blue; } /* element selector */
+.class-selector { color: green; } /* class selector */
+#id-selector { color: red; } /* id selector */
+h1, .group1 { color: purple; } /* group selector */
+* { font-family: 'Montserrat', sans-serif; } /* universal selector */
+
+/* 15. Shadows */
+.box-shadow{box-shadow:5px 5px 10px gray;padding:20px;border-radius:5px;margin-bottom:15px;text-align:center;}
+.text-shadow{text-shadow:2px 2px 5px red;}
+
+/* 16. Gradients */
+.linear{height:100px;background:linear-gradient(to right,green,lightgreen);border-radius:5px;margin:10px 0;}
+.radial{height:100px;background:radial-gradient(circle,skyblue,white);border-radius:5px;margin:10px 0;}
+
+/* 17. Text */
+.text1{font-size:16px;}
+.text2{font-size:28px;font-weight:bold;}
+.text3{font-style:italic;color:green;}
+
+/* 18. Libraries */
+.library-text{font-family: 'Montserrat', sans-serif; font-size:18px; margin-bottom:10px;}
+.library-icons i{margin-right:10px; font-size:30px;}
+</style>
+</head>
+
+<body>
+
+<h1 class="text-shadow">CSS Complete Detailed Demo</h1>
+
+<!-- 1. Borders -->
+<div class="section-box">
+<h2>1. Borders</h2>
+<div class="border-demo top">Top Border</div>
+<div class="border-demo right">Right Border</div>
+<div class="border-demo bottom">Bottom Border</div>
+<div class="border-demo left">Left Border</div>
+</div>
+
+<!-- 2. Hover Effect -->
+<div class="section-box">
+<h2>2. Hover Effect</h2>
+<div class="hover-box"></div>
+</div>
+
+<!-- 3. Anchor -->
+<div class="section-box">
+<h2>3. Anchor</h2>
+<a href="#">Click Me</a>
+</div>
+
+<!-- 4. Pseudo Elements -->
+<div class="section-box">
+<h2>4. Pseudo Elements</h2>
+<div class="pseudo">
+<p>Nature teaches us patience and beauty.</p>
+</div>
+</div>
+
+<!-- 5. Display -->
+<div class="section-box">
+<h2>5. Display</h2>
+<h1 class="inline">Inline H1</h1>
+<h1>Normal H1</h1>
+</div>
+
+<!-- 6. Position -->
+<div class="section-box">
+<h2>6. Position</h2>
+<div class="sticky">Sticky Header</div>
+<div class="relative">Relative
+  <div class="absolute">Absolute</div>
+</div>
+<div class="fixed">Fixed</div>
+</div>
+
+<!-- 7. Image Hover Zoom -->
+<div class="section-box">
+<h2>7. Image Hover Zoom (Natural Image)</h2>
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Nature">
+</div>
+</div>
+
+<div class="section-box">
+<h2>8. Lists with Different CSS Styles</h2>
+
+<ul class="list-square">
+  <li>Mountain</li>
+  <li>River</li>
+</ul>
+
+<ul class="list-circle">
+  <li>Moon</li>
+  <li>Stars</li>
+</ul>
+
+<ul class="list-disc">
+
+  <li>Cherry</li>
+</ul>
+
+</div>
+
+
+<!-- 9. Visibility -->
+<div class="section-box">
+<h2>9. Visibility</h2>
+<div class="visibility">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" width="120">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" width="120">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" width="120">
+</div>
+</div>
+
+<!-- 10. Cursor Types -->
+<div class="section-box">
+<h2>10. Cursor Types</h2>
+<div class="cursor pointer">Pointer</div>
+<div class="cursor wait">Wait</div>
+<div class="cursor zoom">Zoom</div>
+<div class="cursor not">Not Allowed</div>
+<div class="cursor move">Move</div>
+<div class="cursor text">Text</div>
+<div class="cursor help">Help</div>
+<div class="cursor copy">Copy</div>
+</div>
+
+<!-- 11. Button -->
+<div class="section-box">
+<h2>11. Button</h2>
+<div class="btn-div">Div Button</div>
+</div>
+
+<!-- 12. Filters -->
+<div class="section-box">
+<h2>12. Filters (Images Change on Reload)</h2>
+<div class="filters">
+  <img src="https://picsum.photos/300/200?random=1" class="blur">
+  <img src="https://picsum.photos/300/200?random=2" class="gray">
+  <img src="https://picsum.photos/300/200?random=3" class="sepia">
+  <img src="https://picsum.photos/300/200?random=4" class="bright">
+</div>
+</div>
+
+<!-- 13. Colors -->
+<div class="section-box">
+<h2>13. Colors</h2>
+<div class="color hex">HEX</div>
+<div class="color rgb">RGB</div>
+<div class="color rgba">RGBA</div>
+<div class="color hsl">HSL</div>
+<div class="color hsla">HSLA</div>
+<div class="color name">Color Name</div>
+</div>
+
+<!-- 14. CSS Selectors -->
+<div class="section-box">
+<h2>14. CSS Selectors</h2>
+<p>This paragraph uses <strong>element selector</strong> (p { color: blue; }).</p>
+<p class="class-selector">This paragraph uses a <strong>class selector</strong> (.class-selector { color: green; }).</p>
+<p id="id-selector">This paragraph uses an <strong>ID selector</strong> (#id-selector { color: red; }).</p>
+<p class="group1">This paragraph uses a <strong>group selector</strong> (h1, .group1 { color: purple; }).</p>
+<p>This paragraph uses a <strong>universal selector</strong> (* { font-family: Montserrat; }).</p>
+</div>
+
+<!-- 15. Shadows -->
+<div class="section-box">
+<h2>15. Shadows</h2>
+<div class="box-shadow">This div has <strong>box-shadow</strong></div>
+<h1 class="text-shadow">This H1 has <strong>text-shadow</strong></h1>
+</div>
+
+<!-- 16. Gradients -->
+<div class="section-box">
+<h2>16. Gradients</h2>
+<div class="linear"></div>
+<div class="radial"></div>
+</div>
+
+<!-- 17. Text Properties -->
+<div class="section-box">
+<h2>17. Text Properties</h2>
+<p class="text1">Normal Text</p>
+<p class="text2">Big Bold Text</p>
+<p class="text3">Styled Font Text</p>
+</div>
+
+<!-- 18. Libraries -->
+<div class="section-box">
+<h2>18. Libraries</h2>
+<p class="library-text">
+  This text uses <strong>Google Fonts</strong> (Montserrat) for a modern look.
+</p>
+<p class="library-icons">
+  <i class="fa-solid fa-leaf" style="color:green;"></i>
+  <i class="fa-solid fa-star" style="color:gold;"></i>
+  <i class="fa-solid fa-heart" style="color:red;"></i>
+</p>
+<button class="btn btn-primary">Bootstrap Primary Button</button>
+<button class="btn btn-success">Bootstrap Success Button</button>
+
+<div class="card" style="width:18rem; margin-top:15px;">
+  <img src="https://picsum.photos/200/120" class="card-img-top" alt="Nature Image">
+  <div class="card-body">
+    <h5 class="card-title" style="font-family: 'Montserrat', sans-serif;">Beautiful Nature</h5>
+    <p class="card-text" style="font-family: 'Montserrat', sans-serif;">
+      This card demonstrates Bootstrap styling combined with Google Fonts and Font Awesome icons.
+    </p>
+    <a href="#" class="btn btn-primary"><i class="fa-solid fa-arrow-right"></i> Learn More</a>
+  </div>
+</div>
+</div>
+
+</body>
+</html>
